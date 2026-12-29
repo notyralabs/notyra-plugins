@@ -19,7 +19,7 @@ function publish(existing,fail=false){
   printf '%s\\n' "$*"
   if [ "$FAIL_UPLOAD" = "1" ]; then return 1; fi
 }
-${script}`],{cwd:dir,encoding:'utf8',env:{...process.env,TAG:'v1.0.0',REPO:'yuma-shin/notyra-plugins',VIEW_STATUS:existing?'0':'1',FAIL_UPLOAD:fail?'1':'0'}})
+${script}`],{cwd:dir,encoding:'utf8',env:{...process.env,TAG:'v1.0.0',REPO:'notyralabs/notyra-plugins',VIEW_STATUS:existing?'0':'1',FAIL_UPLOAD:fail?'1':'0'}})
   }finally{
     if(!dir.startsWith(resolve(tmpdir())+sep)||!basename(dir).startsWith('notyra-release-test-'))throw new Error('Cleanup escaped fixture directory')
     rmSync(dir,{recursive:true,force:true})

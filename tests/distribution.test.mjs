@@ -33,7 +33,7 @@ test('every registry entry resolves to its own complete ZIP in the collection re
   assert.equal(registry.plugins.length, 5)
   const ids = new Set(), themeIds = new Set()
   for (const entry of registry.plugins) {
-    assert.equal(entry.repo, 'yuma-shin/notyra-plugins')
+    assert.equal(entry.repo, 'notyralabs/notyra-plugins')
     assert.ok(!ids.has(entry.id)); ids.add(entry.id)
     const files = unzip(`dist/${entry.id}.zip`)
     const parsed = parseManifest(files.get('package.json'))
