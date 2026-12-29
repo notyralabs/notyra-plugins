@@ -22,7 +22,7 @@ Use Settings → Plugins → Registry and select each plugin. After installing a
 
 **設定 → プラグイン → レジストリ**から必要なものを個別にインストールします。テーマはインストール後、**設定 → 外観**で選択します。ToC はメインウィンドウのサイドパネルで使えます。
 
-The host must support collection releases: registry installs and updates select `<plugin-id>.zip` from the latest GitHub Release. Entering only `yuma-shin/notyra-plugins` selects ToC through the legacy `notyra-plugin.zip` alias. Use the registry to choose a theme. Registry installation requires merged registry data and published Release assets.
+The host must support collection releases: registry installs and updates select `<plugin-id>.zip` from the latest GitHub Release. Entering only `notyralabs/notyra-plugins` selects ToC through the legacy `notyra-plugin.zip` alias. Use the registry to choose a theme. Registry installation requires merged registry data and published Release assets.
 
 同じ Release にプラグインごとの `<plugin-id>.zip` を置く配布方式に対応した本体が必要です。リポジトリ名だけを直接指定した場合は、従来名の `notyra-plugin.zip` を使って ToC をインストールします。テーマはレジストリから選んでください。初回 Release の公開前は、開発者モードでローカルの配布物を確認できます。
 
@@ -42,7 +42,7 @@ Load a built `plugins/<plugin-id>` folder in Developer Mode, or extract its ZIP 
 
 ビルド後の `plugins/<プラグインID>`、または配布 ZIP を空フォルダへ展開したものを開発者モードで選択します。ルートは workspace 用なので、プラグインとしては読み込めません。
 
-ToC parses ATX/Setext headings, ignores fenced code and quoted headings, and navigates to the original source line. Its API types come from the independent [notyra-plugin-api](https://github.com/yuma-shin/notyra-plugin-api) package at version 3.1.7; runtime imports use the host's virtual modules. Until the first npm publication, the dependency pins that repository's immutable commit tarball. No API source is vendored here. After publication, use exact npm version 3.1.7 in the root and ToC manifests and regenerate the lockfile.
+ToC parses ATX/Setext headings, ignores fenced code and quoted headings, and navigates to the original source line. Its API types come from the independent [notyra-plugin-api](https://github.com/notyralabs/notyra-plugin-api) package at version 3.1.7; runtime imports use the host's virtual modules. Until the first npm publication, the dependency pins that repository's immutable commit tarball. No API source is vendored here. After publication, use exact npm version 3.1.7 in the root and ToC manifests and regenerate the lockfile.
 
 ## Release / 配布
 
